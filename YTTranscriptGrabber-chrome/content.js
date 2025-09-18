@@ -19,7 +19,9 @@ function extractFromAriaLabel(label) {
 }
 function scrapeSegments(root) {
   const out = [];
-  const segs = root.querySelectorAll("ytd-transcript-segment-renderer, div.segment[role='button']");
+  let segs = root.querySelectorAll("ytd-transcript-segment-renderer");
+  if (!segs.length) segs = root.querySelectorAll("div.segment[role='button']");
+  const seen = new Set();
   segs.forEach(seg => {
     let timestamp = null;
     let text = null;
@@ -35,7 +37,13 @@ function scrapeSegments(root) {
         text = text || parsed.text;
       }
     }
-    if (timestamp && text) out.push({ timestamp, text });
+    if (timestamp && text) {
+      const key = `${timestamp}||${text}`;
+      if (!seen.has(key)) {
+        seen.add(key);
+        out.push({ timestamp, text });
+      }
+    }
   });
   return out;
 }
