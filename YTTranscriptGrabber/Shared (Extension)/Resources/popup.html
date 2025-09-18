@@ -1,0 +1,24 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Grab Transcript</title>
+    <style>
+      body { font-family: -apple-system, system-ui, sans-serif; margin: 12px; width: 320px; }
+      button { padding: 8px 10px; margin-right: 6px; margin-bottom: 8px; }
+      #status { margin-top: 8px; white-space: pre-wrap; font-size: 12px; }
+      textarea { width: 100%; height: 220px; margin-top: 8px; }
+    </style>
+  </head>
+  <body>
+    <div>
+      <button id="grab">Grab</button>
+      <button id="copy">Copy</button>
+      <button id="download">Download</button>
+      <button id="open">Show</button>
+    </div>
+    <div id="status"></div>
+    <textarea id="out" placeholder="Transcript will appear here"></textarea>
+    <script src="popup.js"></script>
+  </body>
+</html>

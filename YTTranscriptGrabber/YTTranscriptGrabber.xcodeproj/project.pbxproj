@@ -1,0 +1,963 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		81A2A46E2E7BC755000D3C1B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A46D2E7BC755000D3C1B /* AppDelegate.swift */; };
+		81A2A4702E7BC755000D3C1B /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A46F2E7BC755000D3C1B /* SceneDelegate.swift */; };
+		81A2A4732E7BC755000D3C1B /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4712E7BC755000D3C1B /* LaunchScreen.storyboard */; };
+		81A2A4762E7BC755000D3C1B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4742E7BC755000D3C1B /* Main.storyboard */; };
+		81A2A47F2E7BC755000D3C1B /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A47E2E7BC755000D3C1B /* AppDelegate.swift */; };
+		81A2A4822E7BC755000D3C1B /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4802E7BC755000D3C1B /* Main.storyboard */; };
+		81A2A48A2E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 81A2A4892E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		81A2A4942E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 81A2A4932E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		81A2A49A2E7BC755000D3C1B /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A45D2E7BC754000D3C1B /* Main.html */; };
+		81A2A49B2E7BC755000D3C1B /* Main.html in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A45D2E7BC754000D3C1B /* Main.html */; };
+		81A2A49C2E7BC755000D3C1B /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A45F2E7BC754000D3C1B /* Icon.png */; };
+		81A2A49D2E7BC755000D3C1B /* Icon.png in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A45F2E7BC754000D3C1B /* Icon.png */; };
+		81A2A49E2E7BC755000D3C1B /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4602E7BC754000D3C1B /* Style.css */; };
+		81A2A49F2E7BC755000D3C1B /* Style.css in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4602E7BC754000D3C1B /* Style.css */; };
+		81A2A4A02E7BC755000D3C1B /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4612E7BC754000D3C1B /* Script.js */; };
+		81A2A4A12E7BC755000D3C1B /* Script.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4612E7BC754000D3C1B /* Script.js */; };
+		81A2A4A22E7BC755000D3C1B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A4622E7BC754000D3C1B /* ViewController.swift */; };
+		81A2A4A32E7BC755000D3C1B /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A4622E7BC754000D3C1B /* ViewController.swift */; };
+		81A2A4A42E7BC755000D3C1B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4632E7BC755000D3C1B /* Assets.xcassets */; };
+		81A2A4A52E7BC755000D3C1B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4632E7BC755000D3C1B /* Assets.xcassets */; };
+		81A2A4A62E7BC755000D3C1B /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A4652E7BC755000D3C1B /* SafariWebExtensionHandler.swift */; };
+		81A2A4A72E7BC755000D3C1B /* SafariWebExtensionHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 81A2A4652E7BC755000D3C1B /* SafariWebExtensionHandler.swift */; };
+		81A2A4BF2E7BC755000D3C1B /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4B92E7BC755000D3C1B /* popup.js */; };
+		81A2A4C02E7BC755000D3C1B /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BA2E7BC755000D3C1B /* background.js */; };
+		81A2A4C12E7BC755000D3C1B /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BB2E7BC755000D3C1B /* popup.html */; };
+		81A2A4C22E7BC755000D3C1B /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BC2E7BC755000D3C1B /* icons */; };
+		81A2A4C32E7BC755000D3C1B /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BD2E7BC755000D3C1B /* manifest.json */; };
+		81A2A4C42E7BC755000D3C1B /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BE2E7BC755000D3C1B /* content.js */; };
+		81A2A4C52E7BC755000D3C1B /* popup.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4B92E7BC755000D3C1B /* popup.js */; };
+		81A2A4C62E7BC755000D3C1B /* background.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BA2E7BC755000D3C1B /* background.js */; };
+		81A2A4C72E7BC755000D3C1B /* popup.html in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BB2E7BC755000D3C1B /* popup.html */; };
+		81A2A4C82E7BC755000D3C1B /* icons in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BC2E7BC755000D3C1B /* icons */; };
+		81A2A4C92E7BC755000D3C1B /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BD2E7BC755000D3C1B /* manifest.json */; };
+		81A2A4CA2E7BC755000D3C1B /* content.js in Resources */ = {isa = PBXBuildFile; fileRef = 81A2A4BE2E7BC755000D3C1B /* content.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		81A2A48B2E7BC755000D3C1B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81A2A4572E7BC754000D3C1B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81A2A4882E7BC755000D3C1B;
+			remoteInfo = "YTTranscriptGrabber Extension (iOS)";
+		};
+		81A2A4952E7BC755000D3C1B /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 81A2A4572E7BC754000D3C1B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81A2A4922E7BC755000D3C1B;
+			remoteInfo = "YTTranscriptGrabber Extension (macOS)";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		81A2A4AD2E7BC755000D3C1B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				81A2A48A2E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4B42E7BC755000D3C1B /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				81A2A4942E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		81A2A45E2E7BC754000D3C1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = Base; path = Base.lproj/Main.html; sourceTree = "<group>"; };
+		81A2A45F2E7BC754000D3C1B /* Icon.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = Icon.png; sourceTree = "<group>"; };
+		81A2A4602E7BC754000D3C1B /* Style.css */ = {isa = PBXFileReference; lastKnownFileType = text.css; path = Style.css; sourceTree = "<group>"; };
+		81A2A4612E7BC754000D3C1B /* Script.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = Script.js; sourceTree = "<group>"; };
+		81A2A4622E7BC754000D3C1B /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
+		81A2A4632E7BC755000D3C1B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		81A2A4652E7BC755000D3C1B /* SafariWebExtensionHandler.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SafariWebExtensionHandler.swift; sourceTree = "<group>"; };
+		81A2A46A2E7BC755000D3C1B /* YTTranscriptGrabber.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YTTranscriptGrabber.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81A2A46D2E7BC755000D3C1B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		81A2A46F2E7BC755000D3C1B /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		81A2A4722E7BC755000D3C1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		81A2A4752E7BC755000D3C1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		81A2A4772E7BC755000D3C1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		81A2A47C2E7BC755000D3C1B /* YTTranscriptGrabber.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = YTTranscriptGrabber.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		81A2A47E2E7BC755000D3C1B /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		81A2A4812E7BC755000D3C1B /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		81A2A4832E7BC755000D3C1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		81A2A4842E7BC755000D3C1B /* YTTranscriptGrabber.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = YTTranscriptGrabber.entitlements; sourceTree = "<group>"; };
+		81A2A4892E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "YTTranscriptGrabber Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81A2A48E2E7BC755000D3C1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		81A2A4932E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = "YTTranscriptGrabber Extension.appex"; sourceTree = BUILT_PRODUCTS_DIR; };
+		81A2A4982E7BC755000D3C1B /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		81A2A4992E7BC755000D3C1B /* YTTranscriptGrabber.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = YTTranscriptGrabber.entitlements; sourceTree = "<group>"; };
+		81A2A4B92E7BC755000D3C1B /* popup.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = popup.js; path = "Resources/popup.js"; sourceTree = "<group>"; };
+		81A2A4BA2E7BC755000D3C1B /* background.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = background.js; path = "Resources/background.js"; sourceTree = "<group>"; };
+		81A2A4BB2E7BC755000D3C1B /* popup.html */ = {isa = PBXFileReference; lastKnownFileType = text.html; name = popup.html; path = "Resources/popup.html"; sourceTree = "<group>"; };
+		81A2A4BC2E7BC755000D3C1B /* icons */ = {isa = PBXFileReference; lastKnownFileType = folder; name = icons; path = "Resources/icons"; sourceTree = "<group>"; };
+		81A2A4BD2E7BC755000D3C1B /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = manifest.json; path = "Resources/manifest.json"; sourceTree = "<group>"; };
+		81A2A4BE2E7BC755000D3C1B /* content.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; name = content.js; path = "Resources/content.js"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		81A2A4672E7BC755000D3C1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4792E7BC755000D3C1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4862E7BC755000D3C1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4902E7BC755000D3C1B /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		81A2A4562E7BC754000D3C1B = {
+			isa = PBXGroup;
+			children = (
+				81A2A45B2E7BC754000D3C1B /* Shared (App) */,
+				81A2A4642E7BC755000D3C1B /* Shared (Extension) */,
+				81A2A46C2E7BC755000D3C1B /* iOS (App) */,
+				81A2A47D2E7BC755000D3C1B /* macOS (App) */,
+				81A2A48D2E7BC755000D3C1B /* iOS (Extension) */,
+				81A2A4972E7BC755000D3C1B /* macOS (Extension) */,
+				81A2A46B2E7BC755000D3C1B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		81A2A45B2E7BC754000D3C1B /* Shared (App) */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A4622E7BC754000D3C1B /* ViewController.swift */,
+				81A2A4632E7BC755000D3C1B /* Assets.xcassets */,
+				81A2A45C2E7BC754000D3C1B /* Resources */,
+			);
+			path = "Shared (App)";
+			sourceTree = "<group>";
+		};
+		81A2A45C2E7BC754000D3C1B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A45D2E7BC754000D3C1B /* Main.html */,
+				81A2A45F2E7BC754000D3C1B /* Icon.png */,
+				81A2A4602E7BC754000D3C1B /* Style.css */,
+				81A2A4612E7BC754000D3C1B /* Script.js */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		81A2A4642E7BC755000D3C1B /* Shared (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A4B82E7BC755000D3C1B /* Resources */,
+				81A2A4652E7BC755000D3C1B /* SafariWebExtensionHandler.swift */,
+			);
+			path = "Shared (Extension)";
+			sourceTree = "<group>";
+		};
+		81A2A46B2E7BC755000D3C1B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A46A2E7BC755000D3C1B /* YTTranscriptGrabber.app */,
+				81A2A47C2E7BC755000D3C1B /* YTTranscriptGrabber.app */,
+				81A2A4892E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */,
+				81A2A4932E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		81A2A46C2E7BC755000D3C1B /* iOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A46D2E7BC755000D3C1B /* AppDelegate.swift */,
+				81A2A46F2E7BC755000D3C1B /* SceneDelegate.swift */,
+				81A2A4712E7BC755000D3C1B /* LaunchScreen.storyboard */,
+				81A2A4742E7BC755000D3C1B /* Main.storyboard */,
+				81A2A4772E7BC755000D3C1B /* Info.plist */,
+			);
+			path = "iOS (App)";
+			sourceTree = "<group>";
+		};
+		81A2A47D2E7BC755000D3C1B /* macOS (App) */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A47E2E7BC755000D3C1B /* AppDelegate.swift */,
+				81A2A4802E7BC755000D3C1B /* Main.storyboard */,
+				81A2A4832E7BC755000D3C1B /* Info.plist */,
+				81A2A4842E7BC755000D3C1B /* YTTranscriptGrabber.entitlements */,
+			);
+			path = "macOS (App)";
+			sourceTree = "<group>";
+		};
+		81A2A48D2E7BC755000D3C1B /* iOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A48E2E7BC755000D3C1B /* Info.plist */,
+			);
+			path = "iOS (Extension)";
+			sourceTree = "<group>";
+		};
+		81A2A4972E7BC755000D3C1B /* macOS (Extension) */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A4982E7BC755000D3C1B /* Info.plist */,
+				81A2A4992E7BC755000D3C1B /* YTTranscriptGrabber.entitlements */,
+			);
+			path = "macOS (Extension)";
+			sourceTree = "<group>";
+		};
+		81A2A4B82E7BC755000D3C1B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				81A2A4B92E7BC755000D3C1B /* popup.js */,
+				81A2A4BA2E7BC755000D3C1B /* background.js */,
+				81A2A4BB2E7BC755000D3C1B /* popup.html */,
+				81A2A4BC2E7BC755000D3C1B /* icons */,
+				81A2A4BD2E7BC755000D3C1B /* manifest.json */,
+				81A2A4BE2E7BC755000D3C1B /* content.js */,
+			);
+			name = Resources;
+			path = "Shared (Extension)";
+			sourceTree = SOURCE_ROOT;
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		81A2A4692E7BC755000D3C1B /* YTTranscriptGrabber (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81A2A4AE2E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber (iOS)" */;
+			buildPhases = (
+				81A2A4662E7BC755000D3C1B /* Sources */,
+				81A2A4672E7BC755000D3C1B /* Frameworks */,
+				81A2A4682E7BC755000D3C1B /* Resources */,
+				81A2A4AD2E7BC755000D3C1B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81A2A48C2E7BC755000D3C1B /* PBXTargetDependency */,
+			);
+			name = "YTTranscriptGrabber (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "YTTranscriptGrabber (iOS)";
+			productReference = 81A2A46A2E7BC755000D3C1B /* YTTranscriptGrabber.app */;
+			productType = "com.apple.product-type.application";
+		};
+		81A2A47B2E7BC755000D3C1B /* YTTranscriptGrabber (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81A2A4B52E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber (macOS)" */;
+			buildPhases = (
+				81A2A4782E7BC755000D3C1B /* Sources */,
+				81A2A4792E7BC755000D3C1B /* Frameworks */,
+				81A2A47A2E7BC755000D3C1B /* Resources */,
+				81A2A4B42E7BC755000D3C1B /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				81A2A4962E7BC755000D3C1B /* PBXTargetDependency */,
+			);
+			name = "YTTranscriptGrabber (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "YTTranscriptGrabber (macOS)";
+			productReference = 81A2A47C2E7BC755000D3C1B /* YTTranscriptGrabber.app */;
+			productType = "com.apple.product-type.application";
+		};
+		81A2A4882E7BC755000D3C1B /* YTTranscriptGrabber Extension (iOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81A2A4AA2E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber Extension (iOS)" */;
+			buildPhases = (
+				81A2A4852E7BC755000D3C1B /* Sources */,
+				81A2A4862E7BC755000D3C1B /* Frameworks */,
+				81A2A4872E7BC755000D3C1B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "YTTranscriptGrabber Extension (iOS)";
+			packageProductDependencies = (
+			);
+			productName = "YTTranscriptGrabber Extension (iOS)";
+			productReference = 81A2A4892E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		81A2A4922E7BC755000D3C1B /* YTTranscriptGrabber Extension (macOS) */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 81A2A4B12E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber Extension (macOS)" */;
+			buildPhases = (
+				81A2A48F2E7BC755000D3C1B /* Sources */,
+				81A2A4902E7BC755000D3C1B /* Frameworks */,
+				81A2A4912E7BC755000D3C1B /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "YTTranscriptGrabber Extension (macOS)";
+			packageProductDependencies = (
+			);
+			productName = "YTTranscriptGrabber Extension (macOS)";
+			productReference = 81A2A4932E7BC755000D3C1B /* YTTranscriptGrabber Extension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		81A2A4572E7BC754000D3C1B /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					81A2A4692E7BC755000D3C1B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					81A2A47B2E7BC755000D3C1B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					81A2A4882E7BC755000D3C1B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+					81A2A4922E7BC755000D3C1B = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 81A2A45A2E7BC754000D3C1B /* Build configuration list for PBXProject "YTTranscriptGrabber" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 81A2A4562E7BC754000D3C1B;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 81A2A46B2E7BC755000D3C1B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				81A2A4692E7BC755000D3C1B /* YTTranscriptGrabber (iOS) */,
+				81A2A47B2E7BC755000D3C1B /* YTTranscriptGrabber (macOS) */,
+				81A2A4882E7BC755000D3C1B /* YTTranscriptGrabber Extension (iOS) */,
+				81A2A4922E7BC755000D3C1B /* YTTranscriptGrabber Extension (macOS) */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		81A2A4682E7BC755000D3C1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A49C2E7BC755000D3C1B /* Icon.png in Resources */,
+				81A2A4732E7BC755000D3C1B /* LaunchScreen.storyboard in Resources */,
+				81A2A49A2E7BC755000D3C1B /* Main.html in Resources */,
+				81A2A4A02E7BC755000D3C1B /* Script.js in Resources */,
+				81A2A4A42E7BC755000D3C1B /* Assets.xcassets in Resources */,
+				81A2A4762E7BC755000D3C1B /* Main.storyboard in Resources */,
+				81A2A49E2E7BC755000D3C1B /* Style.css in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A47A2E7BC755000D3C1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A49D2E7BC755000D3C1B /* Icon.png in Resources */,
+				81A2A49F2E7BC755000D3C1B /* Style.css in Resources */,
+				81A2A4822E7BC755000D3C1B /* Main.storyboard in Resources */,
+				81A2A4A12E7BC755000D3C1B /* Script.js in Resources */,
+				81A2A4A52E7BC755000D3C1B /* Assets.xcassets in Resources */,
+				81A2A49B2E7BC755000D3C1B /* Main.html in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4872E7BC755000D3C1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A4CA2E7BC755000D3C1B /* content.js in Resources */,
+				81A2A4C62E7BC755000D3C1B /* background.js in Resources */,
+				81A2A4C82E7BC755000D3C1B /* icons in Resources */,
+				81A2A4C92E7BC755000D3C1B /* manifest.json in Resources */,
+				81A2A4C72E7BC755000D3C1B /* popup.html in Resources */,
+				81A2A4C52E7BC755000D3C1B /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4912E7BC755000D3C1B /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A4C42E7BC755000D3C1B /* content.js in Resources */,
+				81A2A4C02E7BC755000D3C1B /* background.js in Resources */,
+				81A2A4C22E7BC755000D3C1B /* icons in Resources */,
+				81A2A4C32E7BC755000D3C1B /* manifest.json in Resources */,
+				81A2A4C12E7BC755000D3C1B /* popup.html in Resources */,
+				81A2A4BF2E7BC755000D3C1B /* popup.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		81A2A4662E7BC755000D3C1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A4A22E7BC755000D3C1B /* ViewController.swift in Sources */,
+				81A2A46E2E7BC755000D3C1B /* AppDelegate.swift in Sources */,
+				81A2A4702E7BC755000D3C1B /* SceneDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4782E7BC755000D3C1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A4A32E7BC755000D3C1B /* ViewController.swift in Sources */,
+				81A2A47F2E7BC755000D3C1B /* AppDelegate.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A4852E7BC755000D3C1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A4A62E7BC755000D3C1B /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81A2A48F2E7BC755000D3C1B /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81A2A4A72E7BC755000D3C1B /* SafariWebExtensionHandler.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		81A2A48C2E7BC755000D3C1B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81A2A4882E7BC755000D3C1B /* YTTranscriptGrabber Extension (iOS) */;
+			targetProxy = 81A2A48B2E7BC755000D3C1B /* PBXContainerItemProxy */;
+		};
+		81A2A4962E7BC755000D3C1B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 81A2A4922E7BC755000D3C1B /* YTTranscriptGrabber Extension (macOS) */;
+			targetProxy = 81A2A4952E7BC755000D3C1B /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin PBXVariantGroup section */
+		81A2A45D2E7BC754000D3C1B /* Main.html */ = {
+			isa = PBXVariantGroup;
+			children = (
+				81A2A45E2E7BC754000D3C1B /* Base */,
+			);
+			name = Main.html;
+			sourceTree = "<group>";
+		};
+		81A2A4712E7BC755000D3C1B /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				81A2A4722E7BC755000D3C1B /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		81A2A4742E7BC755000D3C1B /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				81A2A4752E7BC755000D3C1B /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+		81A2A4802E7BC755000D3C1B /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				81A2A4812E7BC755000D3C1B /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		81A2A4A82E7BC755000D3C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		81A2A4A92E7BC755000D3C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		81A2A4AB2E7BC755000D3C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "YTTranscriptGrabber Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber.Extension;
+				PRODUCT_NAME = "YTTranscriptGrabber Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81A2A4AC2E7BC755000D3C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "YTTranscriptGrabber Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber.Extension;
+				PRODUCT_NAME = "YTTranscriptGrabber Extension";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		81A2A4AF2E7BC755000D3C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = YTTranscriptGrabber;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber;
+				PRODUCT_NAME = YTTranscriptGrabber;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		81A2A4B02E7BC755000D3C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "iOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = YTTranscriptGrabber;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber;
+				PRODUCT_NAME = YTTranscriptGrabber;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		81A2A4B22E7BC755000D3C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/YTTranscriptGrabber.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "YTTranscriptGrabber Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber.Extension;
+				PRODUCT_NAME = "YTTranscriptGrabber Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		81A2A4B32E7BC755000D3C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_ENTITLEMENTS = "macOS (Extension)/YTTranscriptGrabber.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (Extension)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "YTTranscriptGrabber Extension";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@executable_path/../../../../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber.Extension;
+				PRODUCT_NAME = "YTTranscriptGrabber Extension";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		81A2A4B62E7BC755000D3C1B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/YTTranscriptGrabber.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = YTTranscriptGrabber;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber;
+				PRODUCT_NAME = YTTranscriptGrabber;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		81A2A4B72E7BC755000D3C1B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = "macOS (App)/YTTranscriptGrabber.entitlements";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "macOS (App)/Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = YTTranscriptGrabber;
+				INFOPLIST_KEY_NSMainStoryboardFile = Main;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 10.14;
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"-framework",
+					SafariServices,
+					"-framework",
+					WebKit,
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yourCompany.YTTranscriptGrabber;
+				PRODUCT_NAME = YTTranscriptGrabber;
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		81A2A45A2E7BC754000D3C1B /* Build configuration list for PBXProject "YTTranscriptGrabber" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81A2A4A82E7BC755000D3C1B /* Debug */,
+				81A2A4A92E7BC755000D3C1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81A2A4AA2E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber Extension (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81A2A4AB2E7BC755000D3C1B /* Debug */,
+				81A2A4AC2E7BC755000D3C1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81A2A4AE2E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber (iOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81A2A4AF2E7BC755000D3C1B /* Debug */,
+				81A2A4B02E7BC755000D3C1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81A2A4B12E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber Extension (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81A2A4B22E7BC755000D3C1B /* Debug */,
+				81A2A4B32E7BC755000D3C1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		81A2A4B52E7BC755000D3C1B /* Build configuration list for PBXNativeTarget "YTTranscriptGrabber (macOS)" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				81A2A4B62E7BC755000D3C1B /* Debug */,
+				81A2A4B72E7BC755000D3C1B /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 81A2A4572E7BC754000D3C1B /* Project object */;
+}
