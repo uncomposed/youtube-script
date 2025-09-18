@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "YT Transcript Grabber",
   "version": "1.0.0",
-  "description": "Scrape the visible YouTube transcript from the transcript panel.",
+  "description": "Scrape the visible YouTube transcript and export Markdown with video metadata.",
   "permissions": ["activeTab", "scripting", "downloads"],
   "host_permissions": ["https://www.youtube.com/*", "https://m.youtube.com/*"],
   "action": {

@@ -1,3 +1,4 @@
+const extensionApi = typeof chrome !== "undefined" ? chrome : (typeof browser !== "undefined" ? browser : null);
 const state = { lastTranscript: null, lastError: null };
 function timeFromSeconds(s) {
   const n = Number(s);
@@ -47,6 +48,18 @@ function findTranscriptContainer() {
 function buildPlainText(items) {
   return items.map(x => `${x.timestamp} ${x.text}`).join("\n");
 }
+function getVideoMetadata() {
+  const docTitle = (document.title || "").replace(/\s+-\s+YouTube$/i, "").trim();
+  const titleElement = document.querySelector("h1.ytd-watch-metadata, h1.title") || null;
+  const title = titleElement ? titleElement.textContent.trim() : docTitle;
+  const channelLink = document.querySelector("ytd-channel-name a, #channel-name a, .ytd-video-owner-renderer a") || null;
+  const channelName = channelLink ? channelLink.textContent.trim() : null;
+  return {
+    title: title || docTitle || null,
+    channel: channelName || null,
+    url: window.location.href
+  };
+}
 async function getTranscriptNow() {
   try {
     const container = findTranscriptContainer();
@@ -54,9 +67,10 @@ async function getTranscriptNow() {
     const items = scrapeSegments(container);
     if (!items.length) throw new Error("No transcript segments found. Make sure the transcript is visible.");
     const text = buildPlainText(items);
+    const metadata = getVideoMetadata();
     state.lastTranscript = text;
     state.lastError = null;
-    return { ok: true, text, count: items.length };
+    return { ok: true, text, count: items.length, segments: items, metadata };
   } catch (e) {
     state.lastTranscript = null;
     state.lastError = String(e && e.message ? e.message : e);
@@ -65,9 +79,13 @@ async function getTranscriptNow() {
 }
 const mo = new MutationObserver(() => {});
 mo.observe(document.documentElement, { childList: true, subtree: true });
-chrome.runtime.onMessage.addListener((msg, sender, sendResponse) => {
-  if (msg && msg.type === "YT_GRAB_TRANSCRIPT") {
-    getTranscriptNow().then(sendResponse);
-    return true;
-  }
-});
+if (extensionApi && extensionApi.runtime && extensionApi.runtime.onMessage) {
+  extensionApi.runtime.onMessage.addListener((msg, sender, sendResponse) => {
+    if (msg && msg.type === "YT_GRAB_TRANSCRIPT") {
+      getTranscriptNow().then(sendResponse);
+      return true;
+    }
+  });
+} else {
+  console.warn("Extension messaging API is unavailable in this context.");
+}

@@ -4,8 +4,9 @@ Safari Web Extension that captures the transcript visible in the YouTube transcr
 
 ## Features
 - Scrapes every visible transcript segment (timestamp + text) from the transcript drawer.
-- Works after you click **Show transcript** on any YouTube video page.
-- Copy to clipboard, open in a new window, or download as a `.txt` file (with an inline fallback for browsers that lack the downloads API).
+- Automatically captures the video title, channel/creator, and page URL.
+- One-click Markdown export ready for Obsidian – creators are wrapped in `[[double brackets]]`, timestamps stay inline.
+- Copy, open, or download the Markdown (Safari falls back gracefully when the downloads API is missing).
 - Ships as an Xcode project ready for macOS Safari, with the raw web-extension sources kept alongside for Chrome/Chromium testing.
 
 ## Repository Layout
@@ -25,9 +26,10 @@ Safari Web Extension that captures the transcript visible in the YouTube transcr
 ### Using the Extension
 1. Navigate to a YouTube video and open the transcript (••• menu → *Show transcript*).
 2. Click the YTTranscriptGrabber toolbar button.
-3. Press **Grab** to pull the on-screen transcript.
-4. Use **Copy**, **Download**, or **Show** to export the captured text.
-   - On Safari, the download action falls back to an automatic file-save prompt because the `downloads` API is not available. On Chromium browsers, it uses the standard downloads API.
+3. Press **Grab** to pull the on-screen transcript and metadata (title, creator, link).
+4. The textarea fills with Markdown: the header lists `Creator: [[Name]]`, source URL, and capture time, followed by bullet-pointed transcript lines (`- 00:00 …`).
+5. Use **Copy**, **Download**, or **Show** to export the Markdown.
+   - On Safari, the download action falls back to a save dialog because the `downloads` API is not available. On Chromium browsers, it uses the standard downloads API.
 
 ## Chrome / Chromium Testing (Optional)
 1. Open `chrome://extensions` (or the equivalent in Edge/Brave).
@@ -37,11 +39,11 @@ Safari Web Extension that captures the transcript visible in the YouTube transcr
 
 ## Development Notes
 - The content script (`content.js`) searches for `#segments-container` and related transcript nodes and normalises whitespace for consistent output.
-- The popup (`popup.js`) now feature-detects browser APIs to stay compatible with Safari’s WebExtension shims.
+- The popup (`popup.js`) now feature-detects browser APIs to stay compatible with Safari’s WebExtension shims and formats Markdown with metadata.
 - If you make changes to files under `Shared (Extension)/Resources/`, Xcode will package them automatically inside the Safari Web Extension target.
 - Re-run `initial.txt` only if you need to regenerate everything from scratch; otherwise edit the files in-place.
+- Custom icon art (`art/icon-*.png`) is generated via a small Python script so you can tweak colours/shapes and regenerate as needed.
 
 ## Known Limitations
 - You must open the transcript drawer for the scraper to detect segments.
 - Safari currently warns that the `downloads` permission is unsupported. The extension handles this by providing a fallback download path, but Safari will still surface the warning during conversion/build.
-

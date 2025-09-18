@@ -1,0 +1,16 @@
+# macOS noise
+.DS_Store
+
+# Xcode user data / derived outputs
+*.xccheckout
+*.xcuserstate
+xcuserdata/
+project.xcworkspace/xcuserdata/
+DerivedData/
+
+# Build artifacts
+build/
+
+# Safari Web Extension converter temp folders
+*.xcworkspace/xcuserdata/
+
